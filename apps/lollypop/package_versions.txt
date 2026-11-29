@@ -365,8 +365,8 @@ xkeyboard-config-lang           2.47-r0                  apk
 xprop                           1.2.8-r0                 apk           
 xset                            1.2.5-r1                 apk           
 xz-libs                         5.8.4-r0                 apk           
-yt-dlp                          2026.10.21               python        
-yt-dlp-core                     2026.10.21-r0            apk           
-yt-dlp-core-pyc                 2026.10.21-r0            apk           
+yt-dlp                          2026.11.23               python        
+yt-dlp-core                     2026.11.23-r0            apk           
+yt-dlp-core-pyc                 2026.11.23-r0            apk           
 zlib                            1.4-r0                   apk           
 zstd-libs                       1.6.0-r1                 apk           
